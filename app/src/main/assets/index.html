@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ur-Latn">
+<head>
+  <meta charset="utf-8">
+  <title>Phone Screen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101418'/%3E%3Crect x='10' y='6' width='12' height='20' rx='3' fill='%23ffb454'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="app">
+    <div id="left">
+      <p id="view-only" hidden>Abhi sirf screen nazar aa rahi hai. Laptop se chalane ke liye phone par <b>Phone Screen</b> app kholein aur <b>Mouse aur keyboard</b> wali setting on karein.</p>
+      <div id="stage">
+        <canvas id="screen" width="9" height="19" aria-label="Phone ki screen"></canvas>
+      </div>
+    </div>
+    <nav>
+      <button id="stop"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>Band karein</button>
+      <button data-press="back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+      <button data-press="home"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/></svg>Home</button>
+      <button data-press="recents"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>Khuli apps</button>
+      <button data-press="notifications"><svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/></svg>Notifications</button>
+      <button data-press="louder"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l4 3.5v-11L7 10zM15 12h6M18 9v6"/></svg>Awaaz +</button>
+      <button data-press="quieter"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l4 3.5v-11L7 10zM15 12h6"/></svg>Awaaz −</button>
+      <button id="full"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>Bari screen</button>
+      <button id="help-open"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.6a2.4 2.4 0 1 1 3.4 2.3c-.8.4-1.1.9-1.1 1.7M12 16.6h.01"/></svg>Madad</button>
+    </nav>
+  </main>
+
+  <!-- Catches everything typed on the laptop. -->
+  <textarea id="typing" aria-label="Phone par likhein" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+
+  <section id="cover">
+    <p id="number" hidden></p>
+    <h1 id="headline">Phone se jur raha hai…</h1>
+    <p id="detail"></p>
+    <button id="again" hidden></button>
+  </section>
+
+  <dialog id="help">
+    <h2>Laptop se phone kaise chalayein</h2>
+    <dl>
+      <dt>Click</dt><dd>Tap</dd>
+      <dt>Click daba kar rakhein</dt><dd>Der tak dabana (long press)</dd>
+      <dt>Click daba kar kheenchein</dt><dd>Swipe</dd>
+      <dt>Mouse ka wheel</dt><dd>Upar neeche scroll</dd>
+      <dt>Right-click ya Esc</dt><dd>Back</dd>
+      <dt>Likhna</dt><dd>Phone par likhne ki jagah click karein, phir laptop ke keyboard se likhein</dd>
+      <dt>Ctrl + V</dt><dd>Laptop se copy kiya hua text phone mein likhna</dd>
+    </dl>
+    <form method="dialog"><button>Theek hai</button></form>
+  </dialog>
+</body>
+</html>

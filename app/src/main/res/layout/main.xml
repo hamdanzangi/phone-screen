@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginBottom="16dp"
+            android:text="@string/title"
+            android:textColor="@color/text"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/message"
+            style="@style/Body" />
+
+        <TextView
+            android:id="@+id/address"
+            style="@style/Body"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:autoSizeTextType="uniform"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="@color/accent"
+            android:textIsSelectable="true"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/status"
+            style="@style/Body" />
+
+        <Button
+            android:id="@+id/main"
+            style="@style/Main" />
+
+        <LinearLayout
+            android:id="@+id/control_panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:background="@color/panel"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                style="@style/Body"
+                android:layout_marginBottom="8dp"
+                android:text="@string/control_title"
+                android:textColor="@color/text"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/control"
+                style="@style/Body" />
+
+            <Button
+                android:id="@+id/open_settings"
+                style="@style/Quiet"
+                android:text="@string/open_settings" />
+
+            <TextView
+                android:id="@+id/restricted"
+                style="@style/Body"
+                android:layout_marginTop="16dp"
+                android:text="@string/restricted" />
+
+            <Button
+                android:id="@+id/open_app_info"
+                style="@style/Quiet"
+                android:text="@string/open_app_info" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

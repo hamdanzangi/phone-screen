@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Screen</string>
+    <string name="title">Phone ki screen laptop par</string>
+    <string name="intro">Neeche button dabayein. Android poochega ke screen dikhani hai ya nahi, wahan ijazat de dein.</string>
+    <string name="start">Shuru karein</string>
+    <string name="stop">Band karein</string>
+    <string name="open_this">Laptop par Chrome kholein aur upar address ki jagah ye likhein:</string>
+    <string name="waiting">Laptop ka intezar hai. Phone aur laptop aik hi Wi-Fi par hon.</string>
+    <string name="connected">Laptop jur gaya hai. Ab aap koi bhi app khol sakte hain.</string>
+    <string name="no_network">Phone Wi-Fi se jura hua nahi hai. Pehle Wi-Fi on karein.</string>
+    <string name="question">Laptop par ye number nazar aa raha hai?</string>
+    <string name="yes">Haan, jorein</string>
+    <string name="no">Nahi</string>
+    <string name="control_title">Mouse aur keyboard</string>
+    <string name="control_off">Abhi laptop par screen sirf nazar aayegi. Laptop se phone chalana ho to aik setting on karein:\n\n1. Neeche \"Setting kholein\" dabayein.\n2. List mein \"Phone Screen\" par tap karke usay on karein.</string>
+    <string name="control_on">On hai. Laptop ke mouse aur keyboard se phone chalega.</string>
+    <string name="open_settings">Setting kholein</string>
+    <string name="restricted">Agar \"Restricted setting\" likha aaye: neeche button dabayein, upar kone mein teen nuqte (⋮) dabayein, \"Allow restricted settings\" chunein, phir dobara \"Setting kholein\" dabayein.</string>
+    <string name="open_app_info">App info kholein</string>
+    <string name="control_description">Is se laptop ka mouse aur keyboard is phone ko chala sakta hai. Sirf wo laptop jisay aap ne app mein \"Haan\" kaha ho, aur sirf jab screen sharing chal rahi ho.</string>
+    <string name="sharing">Phone ki screen laptop par ja rahi hai</string>
+    <color name="background">#101418</color>
+    <color name="panel">#1a2027</color>
+    <color name="accent">#ffb454</color>
+    <color name="on_accent">#1d1300</color>
+    <color name="text">#e8edf2</color>
+    <color name="dim">#9aa7b4</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text</item>
+    </style>
+    <style name="Body">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/dim</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+    <style name="Main" parent="@android:style/Widget.Material.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/on_accent</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Quiet" parent="@android:style/Widget.Material.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

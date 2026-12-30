@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'app.phonescreen'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'app.phonescreen'
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = '1.0'
+    }
+    flavorDimensions = ['use']
+    productFlavors {
+        full {
+        }
+        watch { // no accessibility service: for phones that refuse to install the full version
+            applicationIdSuffix = '.watch'
+        }
+    }
+    signingConfigs {
+        release {
+            storeFile = file('../signing.keystore')
+            storePassword = 'android'
+            keyAlias = 'androiddebugkey'
+            keyPassword = 'android'
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
